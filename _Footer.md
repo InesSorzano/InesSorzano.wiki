@@ -1,1 +1,1 @@
-![](https://static.wikia.nocookie.net/character-stats-and-profiles/images/3/3f/41HXUK8edZL.png/revision/latest?cb=20200411161018)
+[![](https://static.wikia.nocookie.net/character-stats-and-profiles/images/3/3f/41HXUK8edZL.png/revision/latest?cb=20200411161018)](https://github.com/InesSorzano/InesSorzano/wiki/P%C3%A1gina-1)
